@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.299.2](https://github.com/Flagsmith/flagsmith/compare/v2.299.1...v2.299.2) (2026-12-15)
+
+
+### CI
+
+* Add repo-level cubic.yaml for specific config ([#9228](https://github.com/Flagsmith/flagsmith/issues/9228)) ([d2da250](https://github.com/Flagsmith/flagsmith/commit/d2da250a9a28c1cc72ba25cf94ac1deaed4357cc))
+
 ## [2.299.1](https://github.com/Flagsmith/flagsmith/compare/v2.299.0...v2.299.1) (2026-12-15)
 
 
